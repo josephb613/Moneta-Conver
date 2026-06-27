@@ -1,0 +1,6 @@
+{
+  "name": "Moneta",
+  "description": "Application mobile de conversion de devises (Yuan, Euro, Dollar) avec une interface élégante et moderne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
